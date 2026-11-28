@@ -115,6 +115,7 @@ Username: [@SumanSo77216044](https://twitter.com/SumanSo77216044)
 |:---|:---|
 | [Angry Web Tools](https://angrytools.com/) | Online Gradient Generator, Image Crop, Color Picker, Blob Generator, etc |
 | [Images Platform](https://www.imagesplatform.com/post/online-tool-to-resize-any-image-to-1280-x-720-resolution-rxJmd) | Online Tool To Resize Any Image To 1280 X 720 Resolution |
+| [ProfilePhotoMaker](https://profilephotomaker.com/) | Free profile picture maker: remove the background from a portrait, pick a look and download an HD image for Instagram, LinkedIn, Discord and more |
 | [Remove Image Background](https://www.remove.bg/) | Remove backgrounds 100% automatically in 5 seconds with one click |
 | [TinyPNG](https://tinypng.com/) | Compression techniques to reduce the file size of your WEBP, JPEG and PNG files |
 | [Carousel Hero](https://carouselhero.com/) | Free generator for social media carousels |
