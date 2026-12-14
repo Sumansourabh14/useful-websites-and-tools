@@ -63,6 +63,7 @@ Username: [@SumanSo77216044](https://twitter.com/SumanSo77216044)
 | Name/Link | Description |
 |:---|:---|
 | [CloudConvert](https://cloudconvert.com/) | An online file converter. Audio, video, document, ebook, archive, image, spreadsheet, etc are supported |
+| [ficktools](https://ficktools.com/) | Free browser-based PDF, image and design tools: merge and sign PDFs, HEIC to JPG, compress images, business cards and more. No uploads, no sign-up |
 | [SmallPDF](https://smallpdf.com/) | All the tools you’ll need to be more productive and work smarter with documents |
 | [WEBP to PNG](https://cloudconvert.com/webp-to-png) | Convert images in Webp format to PNG and vice versa |
 | [Word to PDF](https://smallpdf.com/word-to-pdf) | Free and simple online PDF converter to create PDFs from Word documents. No file size limits, no watermarks |
