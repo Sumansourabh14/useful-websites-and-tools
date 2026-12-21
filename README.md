@@ -3,7 +3,7 @@
 # Useful Websites and Online Tools
 
 A list of highly useful FREE websites and online tools to make our work faster, better and more convenient.
-
+https://github.com/sumansourabh14/useful-websites-and-tools/edit/master/README.md
 > Feel free to [contribute](#question-how-to-contribute) to this repo!
 
 # :link: Table of Contents
@@ -115,6 +115,7 @@ Username: [@SumanSo77216044](https://twitter.com/SumanSo77216044)
 |:---|:---|
 | [Angry Web Tools](https://angrytools.com/) | Online Gradient Generator, Image Crop, Color Picker, Blob Generator, etc |
 | [Images Platform](https://www.imagesplatform.com/post/online-tool-to-resize-any-image-to-1280-x-720-resolution-rxJmd) | Online Tool To Resize Any Image To 1280 X 720 Resolution |
+| [Increase Photo Size](https://increasephotosize.com/) | Increase a photo or signature to the exact KB or MB an upload form needs, without changing its pixels. Free, no sign-up |
 | [Remove Image Background](https://www.remove.bg/) | Remove backgrounds 100% automatically in 5 seconds with one click |
 | [TinyPNG](https://tinypng.com/) | Compression techniques to reduce the file size of your WEBP, JPEG and PNG files |
 | [Carousel Hero](https://carouselhero.com/) | Free generator for social media carousels |
